@@ -1,0 +1,35 @@
+{
+  "agent_name": "Sales Pitch Agent",
+  "agent_id": "698d823421631ec0bb792ec7",
+  "test_input": "Generate a professional sales pitch for our product. Target audience: enterprise IT managers. Focus on key features, benefits, and value propositions from the uploaded documentation.",
+  "response": {
+    "status": "error",
+    "result": {
+      "summary": "No product documentation found; unable to generate a sales pitch.",
+      "data": {
+        "pitch_title": "",
+        "target_audience": "enterprise IT managers",
+        "pitch_style": "Professional",
+        "sales_pitch": "",
+        "key_selling_points": "",
+        "call_to_action": ""
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Pitch Agent",
+      "timestamp": "2024-06-13T22:45:51Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.pitch_title": "string",
+    "result.data.target_audience": "string",
+    "result.data.pitch_style": "string",
+    "result.data.sales_pitch": "string",
+    "result.data.key_selling_points": "string",
+    "result.data.call_to_action": "string"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-12T00:00:00Z"
+}

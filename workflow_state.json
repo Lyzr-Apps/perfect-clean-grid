@@ -1,0 +1,56 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query + Uploaded Docs",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "sales_pitch_agent",
+        "type": "Agent",
+        "label": "Sales Pitch Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Sales Pitch Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "sales_pitch_agent" },
+      { "source": "sales_pitch_agent", "target": "output_node" }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "698d823421631ec0bb792ec7",
+      "agent_name": "Sales Pitch Agent",
+      "description": "Analyzes uploaded product documentation to extract features, benefits, and value propositions, then generates compelling, persuasive sales pitches tailored for target audiences",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "rag_id": "698d821d1c6ae5113485c9d5",
+      "rag_name": "productdocumentskbpn41"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698d821d1c6ae5113485c9d5",
+      "rag_name": "productdocumentskbpn41",
+      "display_name": "Product Documents KB",
+      "description": "Knowledge base for uploaded product documentation including PDFs, Word docs, and text files for sales pitch generation"
+    }
+  ],
+  "response_schemas": [
+    {
+      "agent_id": "698d823421631ec0bb792ec7",
+      "schema_file": "response_schemas/sales_pitch_agent_response.json"
+    }
+  ]
+}

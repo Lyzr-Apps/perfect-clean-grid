@@ -1,0 +1,28 @@
+{
+  "agent_name": "Sales Pitch Agent",
+  "agent_id": "698d823421631ec0bb792ec7",
+  "test_message": "Generate a professional sales pitch for our product. Target audience: enterprise IT managers. Focus on key features, benefits, and value propositions from the uploaded documentation.",
+  "expected_purpose": "Analyzes uploaded product documentation to extract features, benefits, and value propositions, then generates compelling, persuasive sales pitches tailored for target audiences",
+  "timestamp": "2026-02-12T07:34:10.072704",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "summary": "No product documentation found; unable to generate a sales pitch.",
+      "data": {
+        "pitch_title": "",
+        "target_audience": "enterprise IT managers",
+        "pitch_style": "Professional",
+        "sales_pitch": "",
+        "key_selling_points": "",
+        "call_to_action": ""
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Pitch Agent",
+      "timestamp": "2024-06-13T22:45:51Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"summary\": \"No product documentation found; unable to generate a sales pitch.\",\n    \"data\": {\n      \"pitch_title\": \"\",\n      \"target_audience\": \"enterprise IT managers\",\n      \"pitch_style\": \"Professional\",\n      \"sales_pitch\": \"\",\n      \"key_selling_points\": \"\",\n      \"call_to_action\": \"\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Sales Pitch Agent\",\n    \"timestamp\": \"2024-06-13T22:45:51Z\"\n  }\n}"
+}

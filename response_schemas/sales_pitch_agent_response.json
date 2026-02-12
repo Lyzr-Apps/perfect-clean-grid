@@ -1,0 +1,43 @@
+{
+  "agent_name": "Sales Pitch Agent",
+  "agent_id": "698d823421631ec0bb792ec7",
+  "agent_purpose": "Analyzes uploaded product documentation to extract features, benefits, and value propositions, then generates compelling, persuasive sales pitches tailored for target audiences",
+  "description": "Returns a structured sales pitch with title, target audience, pitch style, the full sales pitch text, key selling points, and a call to action. The result object contains a summary string and a data object with all pitch fields.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Sales Pitch Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Thank you for your request. To generate a sample sales pitch response, I need to know which product, target audience, and pitch style you'd like to see (e.g., Professional, Conversational, Technical, Executive Summary). Could you please specify this information or let me know if you'd like a generic template?",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}
